@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://dxkving4va2vo"]
+
+[ext_resource type="Script" uid="uid://eqcigidxr6fa" path="res://title/replay.gd" id="1_f3jim"]
+[ext_resource type="PackedScene" uid="uid://bo5fvgbpa3mv4" path="res://title/main_title.tscn" id="2_h7yeg"]
+[ext_resource type="PackedScene" uid="uid://1njeugluk2g" path="res://title/but_replay.tscn" id="2_ig6ng"]
+[ext_resource type="PackedScene" uid="uid://b5dusthlfvp8l" path="res://title/but_quit.tscn" id="4_0q6do"]
+
+[node name="replay" type="Node2D" unique_id=1918852660]
+process_mode = 2
+script = ExtResource("1_f3jim")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1935336429]
+offset_right = 288.0
+offset_bottom = 512.0
+color = Color(0.043137256, 0.03137255, 0.23137255, 0.65882355)
+
+[node name="title_margin" type="MarginContainer" parent="." unique_id=1746792482]
+offset_right = 288.0
+offset_bottom = 512.0
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 150
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 100
+
+[node name="menu" type="VBoxContainer" parent="title_margin" unique_id=2001122928]
+layout_mode = 2
+
+[node name="main_title" parent="title_margin/menu" unique_id=1926621266 instance=ExtResource("2_h7yeg")]
+visible = false
+layout_mode = 2
+
+[node name="but_replay" parent="title_margin/menu" unique_id=1539356083 instance=ExtResource("2_ig6ng")]
+layout_mode = 2
+
+[node name="but_quit" parent="title_margin/menu" unique_id=100989358 instance=ExtResource("4_0q6do")]
+layout_mode = 2
+
+[connection signal="pressed" from="title_margin/menu/but_replay/but" to="." method="_on_replay_but_pressed"]
+[connection signal="pressed" from="title_margin/menu/but_quit/but" to="." method="_on_quit_but_pressed"]
+
+[editable path="title_margin/menu/but_replay"]
+[editable path="title_margin/menu/but_quit"]

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://c14g8xtnmi32v"]
+
+[ext_resource type="PackedScene" uid="uid://dhtgw1smoffrv" path="res://environment/environment.tscn" id="1_tlwt5"]
+[ext_resource type="PackedScene" uid="uid://0j7pm8asaued" path="res://player/player.tscn" id="2_aqk2v"]
+[ext_resource type="PackedScene" uid="uid://cmpwdupyfjq7r" path="res://ball/ball.tscn" id="3_036b0"]
+[ext_resource type="PackedScene" uid="uid://b8jpr5qnbn52f" path="res://environment/stage_blocks.tscn" id="4_aqk2v"]
+[ext_resource type="AudioStream" uid="uid://dy0ujec3i67oc" path="res://assets/audio/background.ogg" id="5_036b0"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tlwt5"]
+friction = 0.0
+bounce = 1.0
+
+[node name="world" type="Node2D" unique_id=1381796074]
+
+[node name="environment" parent="." unique_id=1809344772 instance=ExtResource("1_tlwt5")]
+
+[node name="player" parent="." unique_id=237555610 instance=ExtResource("2_aqk2v")]
+position = Vector2(144, 470)
+
+[node name="ball" parent="." unique_id=769829443 instance=ExtResource("3_036b0")]
+position = Vector2(144, 450)
+physics_material_override = SubResource("PhysicsMaterial_tlwt5")
+gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 1
+linear_damp_mode = 1
+
+[node name="stage_blocks" parent="." unique_id=96512811 instance=ExtResource("4_aqk2v")]
+
+[node name="background" type="AudioStreamPlayer2D" parent="." unique_id=484715011]
+stream = ExtResource("5_036b0")

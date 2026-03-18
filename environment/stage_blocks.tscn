@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://b8jpr5qnbn52f"]
+
+[ext_resource type="PackedScene" uid="uid://b6u4ppf630rv7" path="res://environment/block.tscn" id="1_c15w1"]
+
+[node name="stage_blocks" type="Node2D" unique_id=96512811]
+
+[node name="block" parent="." unique_id=998836902 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(32, 72)
+
+[node name="block2" parent="." unique_id=478140726 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(64, 72)
+
+[node name="block3" parent="." unique_id=2009438021 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(96, 72)
+
+[node name="block4" parent="." unique_id=757471864 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(128, 72)
+
+[node name="block5" parent="." unique_id=230904770 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(160, 72)
+
+[node name="block6" parent="." unique_id=2019152485 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(192, 72)
+
+[node name="block7" parent="." unique_id=591143878 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(224, 72)
+
+[node name="block8" parent="." unique_id=2120702177 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(256, 72)
+
+[node name="block9" parent="." unique_id=1866000387 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(32, 104)
+
+[node name="block10" parent="." unique_id=955280846 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(64, 104)
+
+[node name="block11" parent="." unique_id=1389877570 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(96, 104)
+
+[node name="block12" parent="." unique_id=1883810044 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(128, 104)
+
+[node name="block13" parent="." unique_id=1364975457 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(160, 104)
+
+[node name="block14" parent="." unique_id=280358316 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(192, 104)
+
+[node name="block15" parent="." unique_id=1305179391 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(224, 104)
+
+[node name="block16" parent="." unique_id=1953784426 groups=["gr_blocks"] instance=ExtResource("1_c15w1")]
+position = Vector2(256, 104)

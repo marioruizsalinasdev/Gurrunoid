@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bo5fvgbpa3mv4"]
+
+[ext_resource type="Texture2D" uid="uid://dpv6s1ktamqvy" path="res://title/image.jpg" id="1_vfilh"]
+[ext_resource type="FontFile" uid="uid://cnrhopj0xuowr" path="res://assets/fonts/advanced_pixel-7.ttf" id="2_r1eje"]
+
+[node name="main_title" type="HBoxContainer" unique_id=1926621266]
+clip_contents = true
+offset_left = 72.0
+offset_right = 207.0
+offset_bottom = 50.0
+
+[node name="icon" type="TextureRect" parent="." unique_id=216846926]
+layout_mode = 2
+texture = ExtResource("1_vfilh")
+expand_mode = 2
+
+[node name="text" type="VBoxContainer" parent="." unique_id=1861857543]
+layout_mode = 2
+
+[node name="gurrunoid" type="Label" parent="text" unique_id=1216389693]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_r1eje")
+theme_override_font_sizes/font_size = 40
+text = "Gurrunoid"
+
+[node name="by" type="Label" parent="text" unique_id=1701874338]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_r1eje")
+theme_override_font_sizes/font_size = 25
+text = "by Gurru"

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b6u4ppf630rv7"]
+
+[ext_resource type="Texture2D" uid="uid://d04facs2fg4fj" path="res://environment/barra5.png" id="1_oae7w"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkviw"]
+size = Vector2(32, 16)
+
+[node name="block" type="StaticBody2D" unique_id=998836902]
+
+[node name="spr_block" type="Sprite2D" parent="." unique_id=589708885]
+texture = ExtResource("1_oae7w")
+
+[node name="col_block" type="CollisionShape2D" parent="." unique_id=587493557 groups=["gr_blocks"]]
+shape = SubResource("RectangleShape2D_mkviw")

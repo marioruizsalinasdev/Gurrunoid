@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cmpwdupyfjq7r"]
+
+[ext_resource type="Texture2D" uid="uid://cdvlq1g1uhq0l" path="res://ball/bola2-b.png" id="1_6plaf"]
+[ext_resource type="Script" uid="uid://dc8tvnjkht48v" path="res://ball/ball.gd" id="1_pwunn"]
+[ext_resource type="AudioStream" uid="uid://cjw6vp803jfqn" path="res://assets/audio/break.ogg" id="3_b1xky"]
+[ext_resource type="AudioStream" uid="uid://yjgi4se27oxs" path="res://assets/audio/hit.wav" id="4_pshbt"]
+[ext_resource type="AudioStream" uid="uid://kbgav5d0ve13" path="res://assets/audio/lose.ogg" id="5_vf1tv"]
+[ext_resource type="AudioStream" uid="uid://rfj77w4wxex" path="res://assets/audio/start.wav" id="6_orjm5"]
+[ext_resource type="AudioStream" uid="uid://cnivrvitqxxar" path="res://assets/audio/you_win.ogg" id="7_melhi"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6plaf"]
+radius = 9.0
+
+[node name="ball" type="RigidBody2D" unique_id=769829443]
+script = ExtResource("1_pwunn")
+
+[node name="spr_ball" type="Sprite2D" parent="." unique_id=1639043610]
+texture = ExtResource("1_6plaf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=20278201]
+shape = SubResource("CircleShape2D_6plaf")
+
+[node name="break" type="AudioStreamPlayer2D" parent="." unique_id=866775776]
+stream = ExtResource("3_b1xky")
+
+[node name="hit" type="AudioStreamPlayer2D" parent="." unique_id=286486792]
+stream = ExtResource("4_pshbt")
+
+[node name="lose" type="AudioStreamPlayer2D" parent="." unique_id=77068381]
+process_mode = 3
+stream = ExtResource("5_vf1tv")
+
+[node name="start" type="AudioStreamPlayer2D" parent="." unique_id=755281983]
+stream = ExtResource("6_orjm5")
+
+[node name="win" type="AudioStreamPlayer2D" parent="." unique_id=969025428]
+stream = ExtResource("7_melhi")

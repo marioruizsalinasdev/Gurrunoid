@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://1njeugluk2g"]
+
+[ext_resource type="PackedScene" uid="uid://drm7cetu851f4" path="res://title/but_parent.tscn" id="1_17pvv"]
+
+[node name="but_replay" unique_id=1539356083 instance=ExtResource("1_17pvv")]
+
+[node name="Label" parent="but" parent_id_path=PackedInt32Array(1213320596) index="0" unique_id=1114037608]
+text = "REPLAY"

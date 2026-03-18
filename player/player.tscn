@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://0j7pm8asaued"]
+
+[ext_resource type="Texture2D" uid="uid://7cng7lrpios6" path="res://player/nave-g.png" id="1_oul6g"]
+[ext_resource type="Script" uid="uid://wxsq2divg5wd" path="res://player/player.gd" id="1_rkbax"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rkbax"]
+size = Vector2(64, 20)
+
+[node name="player" type="CharacterBody2D" unique_id=237555610]
+up_direction = Vector2(0.009999501, 0.99995005)
+script = ExtResource("1_rkbax")
+metadata/_edit_group_ = true
+
+[node name="spr_player" type="Sprite2D" parent="." unique_id=187858644]
+texture = ExtResource("1_oul6g")
+
+[node name="col_player" type="CollisionShape2D" parent="." unique_id=1668967809]
+shape = SubResource("RectangleShape2D_rkbax")
+metadata/_edit_group_ = true

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b5dusthlfvp8l"]
+
+[ext_resource type="PackedScene" uid="uid://drm7cetu851f4" path="res://title/but_parent.tscn" id="1_gnl0u"]
+
+[node name="but_quit" unique_id=1539356083 instance=ExtResource("1_gnl0u")]
+
+[node name="Label" parent="but" parent_id_path=PackedInt32Array(1213320596) index="0" unique_id=1114037608]
+text = "QUIT"

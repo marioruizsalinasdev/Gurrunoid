@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://nhwo2212mfrp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8a1ph"]
+size = Vector2(1, 1)
+
+[node name="borders" type="Node2D" unique_id=596215691]
+
+[node name="border_left" type="StaticBody2D" parent="." unique_id=34291284]
+
+[node name="col_border_left" type="CollisionShape2D" parent="border_left" unique_id=92512470]
+position = Vector2(0, 256)
+scale = Vector2(4, 512)
+shape = SubResource("RectangleShape2D_8a1ph")
+
+[node name="border_right" type="StaticBody2D" parent="." unique_id=834357126]
+position = Vector2(288, 0)
+
+[node name="col_border_right" type="CollisionShape2D" parent="border_right" unique_id=841545560]
+position = Vector2(0, 256)
+scale = Vector2(4, 512)
+shape = SubResource("RectangleShape2D_8a1ph")
+
+[node name="border_top" type="StaticBody2D" parent="." unique_id=2067110281]
+position = Vector2(288, 0)
+
+[node name="col_border_top" type="CollisionShape2D" parent="border_top" unique_id=880317420]
+position = Vector2(-144, -2)
+scale = Vector2(288, 4)
+shape = SubResource("RectangleShape2D_8a1ph")
+
+[node name="border_bot" type="StaticBody2D" parent="." unique_id=1420343291]
+position = Vector2(288, 540)
+
+[node name="col_border_bot" type="CollisionShape2D" parent="border_bot" unique_id=1758167782]
+position = Vector2(-144, -2)
+scale = Vector2(288, 4)
+shape = SubResource("RectangleShape2D_8a1ph")
